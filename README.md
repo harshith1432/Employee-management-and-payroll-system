@@ -1,5 +1,7 @@
 # 🚀 High-End Employee Management & Payroll System
 
+[![CI](https://github.com/harshith1432/Employee-management-and-payroll-system/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/Employee-management-and-payroll-system/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 A premium, glassmorphism-inspired Personnel Management and Financial Orchestration platform. Built with **Python Flask** and **Modern Frontend Architectures**, this system provides a seamless experience for HR specialists, Administrators, and Employees.
 
 ![Premium UI Experience](https://img.shields.io/badge/UI-Glassmorphism-indigo?style=for-the-badge)
